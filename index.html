@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Navbar</title>
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+     body {
+      background: #fdf9cf;
+      font-family: Arial, sans-serif;
+      color: #474306;
+    }
+    .navbar {
+      background: #fdf9cf;
+    }
+    
+    .nav-link {
+      color: #000;
+      font-weight: 500;
+    }
+    .nav-link img{
+      width: 15px;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+      font-weight: bold;
+      color: navy;
+    }
+    .btn-custom {
+      background: transparent;
+      border: 2px solid #000;
+      padding: 8px 20px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .divider {
+      width: 80px;
+      border-top: 3px solid navy;
+      margin: 20px auto;
+    }
+    .project-img {
+      width: 100%;
+      border-radius: 6px;
+    }
+    .contact-form input, .contact-form textarea {
+      border: none;
+      border-bottom: 1px solid #000;
+      border-radius: 0;
+      background: transparent;
+    }
+    .footer {
+      padding: 20px 0;
+      text-align: center;
+      color: #000;
+    }
+    .blink {
+      animation: blink 1s infinite;
+    } 
+    .nav-link img{
+      width: 40px;
+    }
+
+    .about-img {
+      width: 500px;
+  }
+
+    .skill-item img {
+      transition: transform 0.3s ease;
+    }
+    .skill-item p {
+      transition: color 0.3s ease;
+    }
+    .skill-item:hover img {
+      transform: scale(1.2); 
+    }
+    .skill-item:hover p {
+      color: navy; 
+    }
+    .imgg{
+      width: 20px;
+    }
+    .skill-row {
+      animation: rotateRow 5s infinite ease-in-out;
+    }
+    .project-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    } 
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .mx-1 img{
+      width:20px;
+    }
+    #contact{
+      width: 50%;
+      
+    }
+    .form-control{
+     background-color: #fdf9cf;
+     border: none;
+     border-left:2px solid black ;
+     border-bottom: 2px solid black;
+    }
+    #ig{
+      width:40px ;
+    }
+    
+
+@keyframes blink {
+  0%   { opacity: 1; }
+  50%  { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes rotateRow {
+  0% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+  100% { transform: rotate(-2deg); }
+}
+ </style>
+ </head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light  border">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><H1>BVK</H1></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
+      aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 mr-3"  style="gap: 20px;" >
+        <li class="nav-item"><a class="nav-link mx-4" href="#a">Home</a></li>
+        <li class="nav-item"><a class="nav-link mx-4" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link mx-4" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link mx-4" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link mx-4" href="#contact">Contact Me</a></li>
+      </ul>
+      <ul class="navbar-nav ms-auto d-flex flex-lg-row flex-row ">
+        <li class="nav-item"><a class="nav-link" href="https://github.com/Bala924" target="_blank"><img src="img/GIT.png" alt="gitlogo"></a></li>
+        <li class="nav-item"><a class="nav-link" href="www.linkedin.com/in/balavignesh-k-012976226"><img src="img/LINKEDIN.png" alt=""></a></li>
+        <li class="nav-item"><a class="nav-link" href="balavignesh090204@gmail.com"><img src="img/MAIL.png" alt=""></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="container py-5 mt-5 text-center text-lg-start d-flex flex-lg-row flex-column align-items-center justify-content-around">
+  <div>
+    <h1>Hello, I'm <span class="blink">Balavignesh K</span></h1>
+    <h1><span id="typed-text"></span></h1>
+    <ul class="navbar-nav ms-auto d-flex flex-lg-row flex-row ">
+        <li class="nav-item me-2"><a class="nav-link" href="https://github.com/Bala924" target="_blank"><img src="img/GIT.png" alt="gitlogo" id="ig"></a></li>
+        <li class="nav-item me-2"><a class="nav-link" href="www.linkedin.com/in/balavignesh-k-012976226"><img src="img/LINKEDIN.png" alt="" id="ig"></a></li>
+        <li class="nav-item me-2"><a class="nav-link" href="balavignesh090204@gmail.com"><img src="img/MAIL.png" alt="" id="ig"></a></li>
+      </ul>
+    <a href=" download" class="btn btn-custom mt-3">Resume</a>
+  </div>
+  <div class="mt-4 mt-lg-0">
+    <img src="img/IMG.png" alt="Profile" class="rounded-circle border" width="250">
+  </div>
+</section>
+
+<hr class="divider mt-5">
+
+<section id="about" class="container py-5">
+  <h2 class="text ms-2 mt-5" data-aos="fade-right" >ABOUT</h2>
+  <div class="row align-items-center mt-4">
+    <div class="col-lg-4 col-md-5 text-center mb-4 mb-md-0">
+      <img src="img/bgrimg.png" alt="Balavignesh" class="img-fluid " style="max-width: 250px;">
+    </div>
+    <div class="col-lg-8 col-md-7">
+      <p data-aos="fade-left" >Hi, I’m Balavignesh, a passionate Full Stack Developer skilled in building dynamic, user-friendly, and scalable web applications. I create seamless digital experiences using modern frontend and backend technologies, enjoy solving complex problems, learning new tools, and turning creative ideas into high-quality solutions that make an impact.</p>
+      <h5 class="mt-4" data-aos="fade-right" >EDUCATION QUALIFICATION</h5>
+      <ul data-aos="fade-right">
+        <li><strong>2021–2025</strong> – BE-ECE, PSR Engineering College, Sivakasi</li>
+        <li><strong>2020–2021</strong> – XII, SSV Sala MTR HR Sec School, Melur, Madurai</li>
+        <li><strong>2018–2019</strong> – X, SSV Sala MTR HR Sec School, Melur, Madurai</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="divider mt-5">
+
+<section id="skills" class="container py-5 text-center">
+  <h2>SKILLS</h2>
+
+  <h5 class="mt-4">FRONTEND</h5>
+  <br>
+  <div class="skill-row d-flex justify-content-center gap-5 flex-wrap mt-3">
+    <div class="skill-item text-center">
+      <img src="img/HTML.png" alt="HTML" width="60">
+      <p class="mt-2">HTML</p>
+    </div>
+    <div class="skill-item text-center">
+      <img src="img/CSS.png" alt="CSS" width="60">
+      <p class="mt-2">CSS</p>
+    </div>
+    <div class="skill-item text-center">
+      <img src="img/JS.png" alt="JavaScript" width="60">
+      <p class="mt-2">JavaScript</p>
+    </div>
+    <div class="skill-item text-center">
+      <img src="img/bootstrap.png" alt="Bootstrap" width="60">
+      <p class="mt-2">Bootstrap</p>
+    </div>
+    <div class="skill-item text-center">
+      <img src="img/REACT.png" alt="React" width="60">
+      <p class="mt-2">React</p>
+    </div>
+    <div class="skill-item text-center">
+      <img src="img/figma.png" alt="figma" width="60">
+      <p class="mt-2">Figma</p>
+    </div>
+    <div class="skill-item text-center">
+      <img src="img/GITT.png" alt="figma" width="60">
+      <p class="mt-2">Git</p>
+    </div>
+  </div>
+
+  <h5 class="mt-4">BACKEND</h5>
+  <br>
+  <div class="skill-row d-flex justify-content-center gap-5 flex-wrap mt-3">
+    <div class="skill-item text-center">
+      <img src="img/SPRINGBOOT.png" alt="Spring Boot" width="60">
+      <p class="mt-2">Spring Boot</p>
+    </div>
+    <div class="skill-item text-center">
+      <img src="img/JAVA.png" alt="Java" width="60">
+      <p class="mt-2">Java</p>
+    </div>
+    <div class="skill-item text-center">
+      <img src="img/MYSQL.png" alt="MySQL" width="60">
+      <p class="mt-2">MySQL</p>
+    </div>
+    <div class="skill-item text-center">
+      <img src="img/NODEJS.png" alt="Node.js" width="60">
+      <p class="mt-2">Node.js</p>
+    </div>
+  </div>
+</section>
+<hr class="divider mt-5">
+
+
+<section id="projects" class="container py-5">
+  <h2 class="text-center mb-4">PROJECTS</h2>
+  <div id="projectsCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="row justify-content-center">
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card text-center p-3 border rounded">
+              <img src="img/project.png" alt="Project 1" class="img-fluid rounded mb-2">
+              <h5>Project Name 1</h5>
+              <div class="mt-2">
+                <a href="#" class="mx-1"><i class="bi bi-github fs-5"></i><img src="img/GIT.png" alt="git"></a>
+                <a href="#" class="mx-1"><i class="bi bi-linkedin fs-5"></i><img src="img/LINKEDIN.png" alt="linked"></a>
+                
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card text-center p-3 border rounded">
+              <img src="img/project.png" alt="Project 2" class="img-fluid rounded mb-2">
+              <h5>Project Name 2</h5>
+              <div class="mt-2">
+                <a href="#" class="mx-1"><i class="bi bi-github fs-5"></i><img src="img/GIT.png" alt="git"></a>
+                <a href="#" class="mx-1"><i class="bi bi-linkedin fs-5"></i><img src="img/LINKEDIN.png" alt="lined"></a>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="carousel-item">
+        <div class="row justify-content-center">
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card text-center p-3 border rounded">
+              <img src="img/project.png" alt="Project 3" class="img-fluid rounded mb-2">
+              <h5>Project Name 3</h5>
+              <div class="mt-2">
+                <a href="#" class="mx-1"><i class="bi bi-github fs-5"></i><img src="img/GIT.png" alt="git"></a>
+                <a href="#" class="mx-1"><i class="bi bi-linkedin fs-5"></i><img src="img/LINKEDIN.png" alt="linked"></a>
+               
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card text-center p-3 border rounded">
+              <img src="img/project.png" alt="Project 4" class="img-fluid rounded mb-2">
+              <h5>Project Name 4</h5>
+              <div class="mt-2">
+                <a href="#" class="mx-1"><i class="bi bi-github fs-5"></i><img src="img/GIT.png" alt="git"></a>
+                <a href="#" class="mx-1"><i class="bi bi-linkedin fs-5"></i><img src="img/LINKEDIN.png" alt="linked"></a>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+   
+    <button class="carousel-control-prev" type="button" data-bs-target="#projectsCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#projectsCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</section>
+
+<hr class="divider mt-5">
+
+
+
+<section id="contact" class="container py-5">
+  <h2 class="text-center mb-4">Contact Me</h2>
+  <form id="contact-form">
+    <div class="mb-3">
+      <label for="user_name" class="form-label">Name</label>
+      <input type="text" class="form-control" id="user_name" name="user_name" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="user_email" class="form-label">Email</label>
+      <input type="email" class="form-control" id="user_email" name="user_email" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="user_phone" class="form-label">Phone</label>
+      <input type="tel" class="form-control" id="user_phone" name="user_phone" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="message" class="form-label">Message</label>
+      <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary " id="bts" >Send</button>
+  </form>
+
+  
+  <p id="form-status" class="mt-3 text-center"></p>
+</section>
+
+
+<hr class="divider mt-5">
+
+
+<footer class="footer  py-4">
+  <div class="container text-center">
+    <p class="mb-2">Email: <a href="mailto:balavignesh090204@gmail.com">balavignesh090204@gmail.com</a></p>
+     <p class="mb-2">Phone: <a href="mailto:balavignesh090204@gmail.com">+91-9360881395</a></p>
+    <div class="mb-2">
+      <a href="#" class="mx-2 fs-4"><i class="bi bi-linkedin"></i><img src="img/GIT.png" class="imgg" alt="imgi"></a>
+      <a href="#" class="mx-2 fs-4"><i class="bi bi-github"></i><img src="img/LINKEDIN.png" class="imgg" alt="imh"></a>
+      <a href="#" class="mx-2 fs-4"><i class="bi bi-envelope"></i><img src="img/MAIL.png" class="imgg" alt="img"></a>
+    </div>
+    <p class="mb-0">&copy; 2025 Balavignesh K. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script>
+  var typed = new Typed("#typed-text", {
+    strings: ["Full Stack Developer", "UI/UX Designer"],
+    typeSpeed: 80,
+    backSpeed: 50,
+    backDelay: 1000,
+    loop: true
+  });
+</script>
+
+<script>
+  AOS.init({
+    duration: 1000,  
+    delay: 200,    
+    once:true,     
+  });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script type="text/javascript">
+  (function(){
+     emailjs.init("v4vP4ukKhBmAKh3QN"); 
+  })();
+</script>
+
+<script>
+  
+  document.getElementById("contact-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    emailjs.sendForm("service_xo9qzwp", "template_qfwlzjg", this)
+      .then(() => {
+        document.getElementById("form-status").innerText = " Message sent successfully!";
+        document.getElementById("form-status").style.color = "green";
+        this.reset();
+      }, (error) => {
+        document.getElementById("form-status").innerText = "Failed to send message. Try again.";
+        document.getElementById("form-status").style.color = "red";
+        console.error("EmailJS Error:", error);
+      });
+  });
+</script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
